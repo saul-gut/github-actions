@@ -1,4 +1,5 @@
 name: Practica de Variables
+run-name: ¡Estoy aprendiendo a usar Variables!
 
 on:
   push:
